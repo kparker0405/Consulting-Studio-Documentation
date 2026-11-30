@@ -226,50 +226,29 @@ for (i in seq_len(nrow(scores))) {
     )
   }
 
+scores_by_qid[[qid]][[position]] <- list(
+  nodeKey = node_key,
 
+  enterpriseImpact = read_score(
+    "EnterpriseImpact"
+  ),
 
- 
-  # Optional display text.
-  title <- if ("Title" %in% names(scores)) {
-    optional_text(row$Title[[1]])
-  } else {
-    ""
-  }
+  criticalRigor = read_score(
+    "CriticalRigor"
+  ),
 
-  body <- if ("Body" %in% names(scores)) {
-    optional_text(row$Body[[1]])
-  } else {
-    ""
-  }
+  strategicDecisiveness = read_score(
+    "StrategicDecisiveness"
+  ),
 
-  scores_by_qid[[qid]][[position]] <- list(
-    nodeKey = node_key,
+  stakeholderTrust = read_score(
+    "StakeholderTrust"
+  ),
 
-    enterpriseImpact = read_score(
-      "EnterpriseImpact"
-    ),
-
-    criticalRigor = read_score(
-      "CriticalRigor"
-    ),
-
-    strategicDecisiveness = read_score(
-      "StrategicDecisiveness"
-    ),
-
-    stakeholderTrust = read_score(
-      "StakeholderTrust"
-    ),
-
-    resourcefulness = read_score(
-      "Resourcefulness"
-    ),
-
-   
-    title = title,
-    body = body
+  resourcefulness = read_score(
+    "Resourcefulness"
   )
-}
+)
 
 
 # ============================================================
