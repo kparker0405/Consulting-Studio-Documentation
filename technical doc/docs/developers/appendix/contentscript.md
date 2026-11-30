@@ -7,9 +7,6 @@ library(jsonlite)
 # HELPERS
 # ============================================================
 
-# Read the entire file using one consistent encoding.
-# Try UTF-8 first, then Windows-1252.
-# Do not silently discard unreadable characters.
 read_configuration_csv <- function(filename) {
   if (!file.exists(filename)) {
     stop("File not found: ", filename, call. = FALSE)
