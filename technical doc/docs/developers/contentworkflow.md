@@ -22,7 +22,7 @@ The conversion scripts determine which source files are included in each JSON ou
 2. Update the relevant rows in `scores.csv`.
 3. Confirm that each scored question has five choices and that scores use the **0–4 rubric**.
 4. Export the file as **CSV UTF-8**.
-5. Run the [scoring-conversion script][appendix/scorescript.md] to generate `scores.json`.
+5. Run the [scoring-conversion script](appendix/scorescript.md) to generate `scores.json`.
 6. Upload the new JSON file to the Qualtrics Files Library.
 7. Update the configuration-loader URL if the file URL changed.
 8. Begin a fresh test response and verify the configuration version.
