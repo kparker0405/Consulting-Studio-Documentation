@@ -12,6 +12,7 @@
     * [Content Conversion Script](appendix/contentscript.md)
     * [Scores Conversion Script](appendix/scorescript.md)
     * [Files Schema](appendix/fileschemas.md)
+    * [Embedded Data Reference](appendix/embeddeddataref.md)
    
   * Testing
     * [Content Testing Checklist](developers/testing/checklist.md)
