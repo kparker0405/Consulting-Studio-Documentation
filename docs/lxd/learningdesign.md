@@ -1,6 +1,9 @@
 ## <i class="fa-solid fa-person-chalkboard"></i> Learning Design
 
-* [Decision Methodology](decisionmethodology.md)
-* [Instructional Context](instructionalcontext.md)
-* [Learning Objectives](learningobjectives.md)
-* [Simulation Structure](simstructure.md)
+* [Business Case](/lxd/businesscase.md)
+* [Learning Objectives](/lxd/learningobjectives.md)
+* [Simulation Structure](/lxd/simstructure.md)
+* [Scoring Dimensions](lxd/scoredimensions.md)
+* [Decision Methodology](/lxd/decisionmethodology.md)
+* [Curveballs](/lxd/curveballs.md)
+* [Strategic Profiles and Archetypes](/lxd/archetypes.md)
