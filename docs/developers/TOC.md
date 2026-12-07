@@ -4,7 +4,7 @@
   * [Development Mode](appendix/developmentmode.md)
   * [Release Schedule Methodology](releasemethodology.md)
   * [Technical Architecture](technicalarchitecture.md)
-  * [Troubleshooting Procedures](recovery.md)
+  * [Troubleshooting Procedures](appendix/recovery.md)
   
   * Technical Appendix
     * [Survey Flow](appendix/surveyflow.md)
