@@ -16,5 +16,5 @@
     * [Embedded Data Reference](appendix/embeddeddataref.md)
    
   * Testing
-    * [Content Testing Checklist](developers/testing/checklist.md)
-    * [Pre-Launch Checklist](developers/testing/testing.md)
+    * [Content Testing Checklist](testing/checklist.md)
+    * [Pre-Launch Checklist](testing/testing.md)
