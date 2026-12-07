@@ -1,11 +1,13 @@
 **Release-Schedule Methodology**
 
 Levels are released according to this schedule:
-| Level| Unlocked data/time| Time zone|
+
+| Level | Unlock date/time | Time zone |
 |---|---|---|
-|2| [Date/time] | America/Detroit|
-|3| [Date/time] | America/Detroit|
-|4| [Date/time] | America/Detroit|
+| 2 | [Date/time] | America/Detroit |
+| 3 | [Date/time] | America/Detroit |
+| 4 | [Date/time] | America/Detroit |
+
 
 Release logic uses the Google Apps Script server time.
 
