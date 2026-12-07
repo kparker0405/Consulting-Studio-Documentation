@@ -1,10 +1,10 @@
-## <i class="fa-solid fa-code"></i> For Developers
+## <i class="fa-solid fa-code"></i> For Developers ##
 
-  * [Content Workflow](/contentworkflow.md)
-  * [Development Mode](/appendix/developmentmode.md)
-  * [Release Schedule Methodology](/releasemethodology.md)
-  * [Technical Architecture](/technicalarchitecture.md)
-  * [Troubleshooting Procedures](/appendix/recovery.md)
+  * [Content Workflow](/developers/contentworkflow.md)
+  * [Development Mode](/developers/appendix/developmentmode.md)
+  * [Release Schedule Methodology](/developers/releasemethodology.md)
+  * [Technical Architecture](/developers/technicalarchitecture.md)
+  * [Troubleshooting Procedures](/developers/appendix/recovery.md)
   
   * Technical Appendix
     * [Survey Flow](/appendix/surveyflow.md)
