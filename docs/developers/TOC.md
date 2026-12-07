@@ -7,14 +7,14 @@
   * [Troubleshooting Procedures](/developers/appendix/recovery.md)
   
   * Technical Appendix
-    * [Survey Flow](/appendix/surveyflow.md)
-    * [Configuration Urls](/appendix/configurls.md)
-    * [Content Conversion Script](/appendix/contentscript.md)
-    * [Scores Conversion Script](/appendix/scorescript.md)
-    * [Files Schema](/appendix/fileschemas.md)
-    * [Qualtrics Navigation Guide](/appendix/qualtricsnavguide.md)
-    * [Embedded Data Reference](/appendix/embeddeddataref.md)
+    * [Survey Flow](/developers/appendix/surveyflow.md)
+    * [Configuration Urls](/developers/appendix/configurls.md)
+    * [Content Conversion Script](/developers/appendix/contentscript.md)
+    * [Scores Conversion Script](/developers/appendix/scorescript.md)
+    * [Files Schema](/developers/appendix/fileschemas.md)
+    * [Qualtrics Navigation Guide](/developers/appendix/qualtricsnavguide.md)
+    * [Embedded Data Reference](/developers/appendix/embeddeddataref.md)
    
   * Testing
-    * [Content Testing Checklist](/testing/checklist.md)
-    * [Pre-Launch Checklist](/testing/testing.md)
+    * [Content Testing Checklist](/developers/testing/checklist.md)
+    * [Pre-Launch Checklist](/developers/testing/testing.md)
