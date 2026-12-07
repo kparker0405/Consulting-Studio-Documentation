@@ -1,7 +1,7 @@
 * [Home](markdown.md)
    
 * Learning Design
-  * [Business Case](lxd/businesscase.md)
+  * [Business Case](https://kparker0405.github.io/Consulting-Studio-Documentation/docs/lxd/businesscase.md)
   * [Simulation Structure](lxd/simstructure.md)
   * [Decision Methodology](lxd/decisionmethodology.md)
   * [Scoring Dimensions](lxd/scoredimensions.md)
