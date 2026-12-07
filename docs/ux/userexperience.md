@@ -1,7 +1,10 @@
 ## <i class="fa-solid fa-user"></i> User Experience
 
-* [Archetype Methodology](archetypemethodology.md)
-* [Curveball Methodology](curveballmethodology.md)
-* [Decision Log and Recaps](decisionlog.md)
-* [Hidden Scoring Methodology](hiddenscoringmethodology.md)
-* [Participation Modes](participationmodes.md)
+* [Participation Modes](/ux/participationmodes.md)
+* [Hidden Scoring Methodology](/ux/hiddenscoringmethodology.md)
+* [Curveball Methodology](/ux/curveballmethodology.md)
+* [Decision Log and Recaps](/ux/decisionlog.md)
+* [Archetype Methodology](/ux/archetypemethodology.md)
+
+
+
