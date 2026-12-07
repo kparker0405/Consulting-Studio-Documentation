@@ -1,7 +1,7 @@
 ## <i class="fa-solid fa-code"></i> For Developers
 
   * [Content Workflow](contentworkflow.md)
-  * [Development Mode](developmentmode.md)
+  * [Development Mode](appendix/developmentmode.md)
   * [Release Schedule Methodology](releasemethodology.md)
   * [Technical Architecture](technicalarchitecture.md)
   * [Troubleshooting Procedures](recovery.md)
