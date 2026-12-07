@@ -7,7 +7,7 @@
 **Faculty lead:** Andy Wicklund  
 **Technical lead:** Kat Parker  
 **Simulation version:** Version 1  
-**Last updated:** 09/25/2026  
+**Last updated:** 12/07/2026  
 **Status:** Draft
 
 ---
