@@ -1,7 +1,7 @@
 **Release-Schedule Methodology**
 
 Levels are released according to this schedule:
-|Level| Unlocked data/time| Time zone|
+| Level| Unlocked data/time| Time zone|
 |---|---|---|
 |2| [Date/time] | America/Detroit|
 |3| [Date/time] | America/Detroit|
