@@ -1,26 +1,13 @@
-**Decision Logs and Recaps**
+**Decision Logs**
 ## Purpose
-Decision logs capture information that multiple-choice selections cannot fully represent:
-* Current recommendation
-* Primary rationale
-* Main uncertainty 
-* Team decision process
-* Confidence level
+Decision logs capture information that multiple-choice selections cannot fully represent. Groups are required to fill out the decision log after they complete each level. The decision log is not visible in solo mode. 
   
 ## Daily decision-log fields
-|Field|Purpose|
-|---|---|
-|Recommendation|Captures the team's current direction|
-|Rationale| Captures the strongest supporting reason|
-|Uncertainty|Identifies the most important unresolved assumption|
-|Alignment|Records how the group reached the decision|
-|Confidence|Records confidence on a 1-5 scale|
+|Field|Question|Type|
+|---|---|---|
+|Assumption| What assumptions underlie your decision-making strategy?| Short answer|
+|Uncertainty| What information gaps do you detect right now about the case/organization?| Short answer|
+|Alignment| How did your team work to align on a strategy?| Multiple choice|
 
-## Recaps
-At the start of later levels, Qualtrics displays a concise recap using piped text from earlier decision logs.
-Recaps may include:
-* Current strategic direction
-* Previous recommendation
-* Primary uncertainty
-* Crisis-response posture
-* Conditions that would cause reconsideration
+## To Edit
+The decision-log questions will need to be changed directly in Qualtrics. 
