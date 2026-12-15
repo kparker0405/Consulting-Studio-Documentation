@@ -215,12 +215,12 @@ for (i in seq_len(nrow(scores))) {
     )
   }
 
-  # Validate each dimension using the current 0–4 rubric.
+  # Validate each dimension using the current 1–5 rubric.
   read_score <- function(column_name) {
     validate_integer(
       row[[column_name]][[1]],
-      minimum = 0,
-      maximum = 4,
+      minimum = 1,
+      maximum = 5,
       column_name = column_name,
       csv_row = csv_row
     )
@@ -249,7 +249,7 @@ scores_by_qid[[qid]][[position]] <- list(
     "Resourcefulness"
   )
 )
-
+}
 
 # ============================================================
 # VALIDATE QUESTION AND NODE MAPPINGS
