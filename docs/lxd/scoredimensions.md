@@ -9,9 +9,5 @@ Each decision affects one or more of five dimensions.
 | Stakeholder Trust | Ability to build credibility, alignment, and professional relationships |
 | Resourcefulness | Ability to use available resources, partnerships, pilots, and adaptive approaches effectively |
 
-## Choice-Level Scoring
-
-Each choice receives a score from 1 to 5 across Enterprise Impact, Critical Rigor, Strategic Decisiveness, Stakeholder Trust, and Resourcefulness.
-
-The ratings are used to describe decision patterns within the
+Each choice receives a score from 1 to 5. The ratings are used to describe decision patterns within the
 simulation. 
