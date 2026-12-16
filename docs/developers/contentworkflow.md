@@ -63,31 +63,6 @@ Sheet-value changes do not normally require Apps Script redeployment or survey p
 
 If the Apps Script code changes, deploy a new script version. If the endpoint URL changes, update the Qualtrics checkpoint JavaScript and publish the survey.
 
-## Versioning and Change Records
-
-Use a version identifier such as:
-
-`YYYY-MM-DD-HHMMSS`
-
-Record:
-
-- Scores JSON version
-- Content JSON version
-- Qualtrics published version
-- Date and editor
-- Summary of changes
-- Testing completed
-- Any effect on active responses
-
-Keep an archived copy of each production CSV and JSON set.
-
-### Production Version Log
-
-<iframe
-  src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSUcIfEVA9lHY0E7GY_rVvJm8C5OTiR4kJh0v_psnDEB1bbk5yY8SyNPiv3BqQsuoKoEoRzf1eflnT8/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false"
-  title="Simulation production version log"
-  style="width:100%; height:450px; border:1px solid #cccccc;"
-  loading="lazy"
 ></iframe>
 
 [Open the version log](https://docs.google.com/spreadsheets/d/1r2S3P2DchtPmd6LSUihmRT2M1pZ7Ex3kiOmi-fh-n_k/edit?usp=sharing)
