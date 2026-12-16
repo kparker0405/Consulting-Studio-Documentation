@@ -1,4 +1,4 @@
-**Release-Schedule Methodology**
+# Release-Schedule Methodology
 
 Levels are released according to this schedule:
 
