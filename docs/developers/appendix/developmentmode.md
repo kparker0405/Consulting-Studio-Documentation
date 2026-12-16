@@ -1,4 +1,4 @@
-**Development Mode**
+# Development Mode
 
 Development mode is configured in content.json.
 
@@ -22,6 +22,4 @@ When DevelopmentMode = FALSE, students see:
 * Decision logs
 * Recaps
 * Curveballs
-* Final outcome
-
-They do not see internal scoring or technical details.
+* Final outcome + scores
