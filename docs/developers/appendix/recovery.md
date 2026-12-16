@@ -1,6 +1,6 @@
-**Recovery Procedures**
+# Recovery Procedures
 
-### Configuration file fails to load
+## Configuration file fails to load
 
 1. Confirm the Qualtrics File Library URL works.
 2. Open the JSON URL directly.
@@ -8,7 +8,6 @@
 4. Confirm the required top-level property exists.
 5. Confirm the survey uses the current file URL.
 6. Begin a new preview response.
-7. Check the browser console.
 
 ### Curveball does not display
 1. Check CurveballStatus.
