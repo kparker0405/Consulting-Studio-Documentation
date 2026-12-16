@@ -2,7 +2,7 @@
 
 Strategic profiles help participants reflect on how their decisions shaped their consulting approach. They describe decision patterns.
 
-Archetypes summarize patterns in participants’ decisions across the simulation. They provide a framework for reflection—not a ranking of teams or a direct measure of consulting ability.
+Archetypes summarize patterns in participants’ decisions across the simulation. They provide a framework for reflection.
 
 The four strategic approaches represent defensible consulting philosophies with different strengths and tradeoffs. A fifth profile identifies a need for greater strategic coherence.
 
