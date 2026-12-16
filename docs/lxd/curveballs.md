@@ -18,17 +18,7 @@ The second event is selected from 15 possible curveballs organized into four cat
 - Cost Pressures & Operating Guardrails
 - Corporate Sponsorship & Revenue Shifts
 
-## Learning Objectives
-
-The events encourage participants to:
-
-- Distinguish facts from assumptions
-- Evaluate whether new information warrants a strategic change
-- Balance growth, feasibility, and stakeholder interests
-- Explain the reasoning behind their response
-- Maintain team alignment under pressure
-
-## Assignment and Debrief
+## Assignments
 
 Group assignments are determined by Team ID, providing a consistent event for each team. Sandbox assignments are randomized for each new playthrough and retained within that response.
 
