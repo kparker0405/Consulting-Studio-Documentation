@@ -1,4 +1,4 @@
-**Scores Conversion Script**
+# Scores Conversion Script
 
 Run this code from the folder containing the CSV. 
 ```
