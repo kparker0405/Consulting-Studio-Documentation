@@ -30,7 +30,7 @@ The displayed order must match the scoring configuration:
 | Fourth | 4 |
 | Fifth | 5 |
 
-**Choice randomization must remain disabled** unless scoring is redesigned to use stable choice identifiers rather than displayed positions.
+**Choice randomization must remain disabled**.
 
 Each scored `NodeKey` must map to one QID. The scoring ledger and dimension normalization depend on this mapping.
 
@@ -56,7 +56,6 @@ The scoring dimensions are:
 - Stakeholder Trust
 - Resourcefulness
 
-Choice scores use the 0–4 rubric.
 
 ### `content.json`
 
@@ -78,17 +77,6 @@ Contains:
 | Version metadata | File version and generation timestamp |
 
 Node titles and body text belong in `content.json`, not `scores.json`.
-
-### Why Two JSON Files?
-
-The separation distinguishes **scoring rules** from **presentation content**:
-
-- `scores.json` defines how decisions contribute to the strategic profile.
-- `content.json` defines what students read and which content is available.
-
-This allows administrators to revise narrative wording without changing scoring rules, or revise scoring without rewriting narrative content. Separate version identifiers also make changes easier to audit.
-
-Both files are loaded together during configuration refresh, so this separation does not require a network request on every decision page.
 
 ## Release Schedule
 
@@ -124,34 +112,3 @@ The browser caches data using `sessionStorage`, including:
 
 The node-display code or shared configuration loader must also make `nodesByQID` available to questions that display node titles and body text.
 
-Subsequent questions read the cached configuration locally rather than repeatedly requesting Google Sheets or downloading the JSON files.
-
-### Temporary Cache Versus Saved Response
-
-Browser storage holds configuration—not the authoritative record of student progress.
-
-Qualtrics responses and embedded data store:
-
-- Selected answers
-- Cumulative scores
-- Completed-node ledger
-- Team ID
-- Assigned curveball IDs
-- Midpoint and final archetype results
-
-`sessionStorage` may be unavailable after a tab is closed or when participants switch devices. Configuration refresh restores the necessary files before the next level.
-
-Resuming the same response still requires the appropriate Qualtrics resume link and survey settings. A Team ID alone does not retrieve a previous response.
-
-## Update and Version Controls
-
-After a configuration change:
-
-1. Export the relevant source CSV files.
-2. Run the appropriate R conversion script.
-3. Upload the new JSON file to the Qualtrics Files Library.
-4. Update all configuration-loader URLs if the file URL changes.
-5. Test using a fresh response.
-6. Publish any survey changes.
-
-Keep scoring rules and curveball array order stable during an active assignment. Reordering curveballs changes deterministic team assignments, and changing scores mid-playthrough can combine results calculated under different rules.
