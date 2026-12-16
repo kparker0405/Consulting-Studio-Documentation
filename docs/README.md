@@ -7,7 +7,7 @@
 **Faculty lead:** Andy Wicklund  
 **Technical lead:** Kat Parker  
 **Simulation version:** Version 1  
-**Last updated:** 12/07/2026  
+**Last updated:** 12/16/2026  
 **Status:** Draft
 
 ---
@@ -24,21 +24,6 @@ It is intended for:
 - Digital education staff
 - Future simulation maintainers
 - Other project stakeholders
-
-This document is designed to answer the following questions:
-
-1. What is the simulation intended to teach?
-2. How does the four-level experience work?
-3. How are team decisions scored?
-4. How are curveballs assigned?
-5. How does the simulation remain consistent for group participants?
-6. Which parts of the simulation are managed in Qualtrics?
-7. Which content is managed outside Qualtrics?
-8. How are updates tested and published?
-9. What data are collected?
-10. What should future maintainers know?
-
----
 
 ## Executive Summary
 
