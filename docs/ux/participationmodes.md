@@ -1,4 +1,4 @@
-**Participation Modes**
+# Participation Modes
 
 ## Group mode
 
