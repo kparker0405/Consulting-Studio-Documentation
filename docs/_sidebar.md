@@ -3,7 +3,6 @@
 * Learning Design
    * [Simulation Structure](/lxd/simstructure.md)
    * [Scoring Dimensions](lxd/scoredimensions.md)
-   * [Decision Methodology](/lxd/decisionmethodology.md)
    * [Curveballs](/lxd/curveballs.md)
    * [Strategic Profiles and Archetypes](/lxd/archetypes.md)
   
