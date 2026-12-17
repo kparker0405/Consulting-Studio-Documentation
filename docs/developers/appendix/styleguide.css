@@ -1,0 +1,726 @@
+/* =========================================================
+   BASIC COLORS AND SPACING
+   ========================================================= */
+
+:root {
+  --blue: #00274c;
+  --blue-light: #1f5c99;
+  --maize: #ffcb05;
+  --purple: #575294;
+  --light-gray: #f2f2f2;
+  --border-gray: #d6d6d6;
+  --white: #ffffff;
+}
+
+
+/* =========================================================
+   QUALTRICS INPUTS
+   ========================================================= */
+
+.Skin .MC .TextEntryBox,
+.Skin .TE .ESTB .InputText,
+.Skin .TE .FORM .InputText,
+.Skin .TE .ML .InputText,
+.Skin .TE .PW .InputText,
+.Skin .TE .SL .InputText {
+  background: #d6dee9 !important;
+}
+
+
+/* =========================================================
+   SHARED TEXT
+   ========================================================= */
+
+.score-title,
+.simulation-newsflash h2,
+.simulation-curveball h2,
+.simulation-ending h2,
+.simulation-ending h3,
+.simulation-recap h2,
+.simulation-recap h3,
+.decision-log h2,
+.decision-log h3,
+.choices-box h3,
+.midpoint-diagnostic h2 {
+  color: var(--blue);
+}
+
+.score-title {
+  margin: 0 0 0.5rem;
+}
+
+.score-body,
+.curveball-body,
+.archetype-midpoint-text,
+.archetype-section > div,
+.recap-item p,
+.recap-transition {
+  line-height: 1.6;
+}
+
+.score-body,
+.curveball-body,
+.archetype-midpoint-text,
+.archetype-section > div {
+  white-space: pre-line;
+}
+
+
+/* =========================================================
+   LABELS
+   ========================================================= */
+
+.newsflash-label,
+.ending-label,
+.decision-log-label,
+.recap-label,
+.midpoint-diagnostic-label {
+  margin: 0 0 0.5rem;
+  color: var(--purple);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   NEWSFLASH AND CURVEBALL
+   ========================================================= */
+
+.simulation-newsflash,
+.simulation-curveball {
+  margin: 1rem 0;
+  padding: 1.25rem;
+  border-left: 6px solid var(--maize);
+  background: #f7f9fb;
+}
+
+.simulation-newsflash h2,
+.simulation-curveball h2 {
+  margin: 0.25rem 0 1rem;
+}
+
+.curveball-category {
+  font-weight: 700;
+}
+
+.curveball-debug,
+.archetype-debug {
+  margin-top: 1rem;
+}
+
+
+/* =========================================================
+   CHOICE BOX
+   ========================================================= */
+
+.choices-box {
+  margin: 1rem 0;
+  padding: 1.5rem;
+  border: 2px solid var(--maize);
+  background: var(--light-gray);
+}
+
+.choices-box h3 {
+  margin-top: 0;
+}
+
+
+/* =========================================================
+   DECISION LOG, RECAP, MIDPOINT, AND ENDING
+   ========================================================= */
+
+.decision-log,
+.simulation-recap,
+.midpoint-diagnostic,
+.simulation-ending {
+  margin: 1rem 0 1.5rem;
+  padding: 1.25rem;
+  border: 2px solid var(--blue);
+  border-radius: 0.5rem;
+  background: var(--white);
+}
+
+.decision-log,
+.simulation-recap {
+  background: #f7f9fb;
+}
+
+.simulation-recap > h2,
+.simulation-recap > h3 {
+  margin: 0 0 1.5rem;
+  line-height: 1.3;
+}
+
+.midpoint-diagnostic h2 {
+  margin: 0 0 1rem;
+}
+
+.archetype-midpoint-text {
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-gray);
+}
+
+.simulation-ending h2 {
+  margin: 0.5rem 0 1.5rem;
+}
+
+.simulation-ending h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.archetype-section {
+  padding: 1rem 0;
+  border-top: 1px solid var(--border-gray);
+}
+
+
+/* =========================================================
+   RECAP ITEMS
+   ========================================================= */
+
+.recap-item {
+  margin: 0;
+  padding: 1rem;
+  border-top: 1px solid var(--border-gray);
+  background: var(--white);
+}
+
+.recap-item:first-of-type {
+  border-top: 5px solid var(--maize);
+}
+
+.recap-item h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+}
+
+.recap-item p {
+  margin: 0;
+}
+
+.recap-transition {
+  margin: 1.5rem 0 0;
+  padding: 1rem;
+  border-left: 5px solid var(--maize);
+  background: var(--light-gray);
+}
+
+
+/* =========================================================
+   STRATEGY PATH
+   ========================================================= */
+
+.strategy-path {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.strategy-path div {
+  padding: 0.75rem;
+  border-top: 5px solid var(--maize);
+  background: var(--white);
+}
+
+.strategy-path strong,
+.strategy-path span {
+  display: block;
+}
+
+.strategy-path span {
+  margin-top: 0.35rem;
+}
+
+
+/* =========================================================
+   AVATAR MESSAGE
+   ========================================================= */
+/* Avatar message box */
+.avatar-message,
+.IM_Avatar > div {
+  display: flex;
+  align-items: flex-start;
+  max-width: 800px;
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  background: #f2f2f2;
+}
+
+/* Avatar image */
+.avatar-message img,
+.IM_Avatar img {
+  width: 80px;
+  height: 80px;
+  margin-right: 1rem;
+  border-radius: 0.5rem;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* Message content */
+.avatar-message-content,
+.MKT_IM_Message {
+  flex: 1;
+}
+
+/* Mobile */
+@media only screen and (max-width: 600px) {
+  .avatar-message,
+  .IM_Avatar > div {
+    display: block;
+  }
+
+  .avatar-message img,
+  .IM_Avatar img {
+    margin: 0 0 1rem;
+  }
+}
+
+/* =========================================================
+   TIME CARD
+   ========================================================= */
+
+.time-card {
+  padding: 2rem;
+  border: 6px solid var(--maize);
+  background: var(--blue);
+}
+
+.time-card p {
+  margin: 0;
+  color: var(--maize);
+  font-weight: 700;
+  letter-spacing: 0.1rem;
+  text-align: center;
+}
+
+
+/* =========================================================
+   ACCORDION
+   ========================================================= */
+
+.accordion > a {
+  position: relative;
+  display: block;
+  margin: 0.5rem 0;
+  padding: 1rem 3rem 1rem 1rem;
+  border-radius: 0.5rem;
+  background: var(--blue);
+  color: var(--white) !important;
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: none !important;
+}
+
+.accordion > a::after {
+  content: "+";
+  position: absolute;
+  top: 50%;
+  right: 1rem;
+  transform: translateY(-50%);
+  font-size: 1.5rem;
+}
+
+.accordion > a[aria-expanded="true"]::after {
+  content: "−";
+}
+
+.accordion > a:hover,
+.accordion > a:focus-visible {
+  background: var(--blue-light);
+  text-decoration: underline !important;
+}
+
+.accordion-content {
+  display: none;
+  padding: 0 1rem 1rem;
+}
+
+.accordion-content.active {
+  display: block;
+}
+
+
+/* =========================================================
+   LINKS AND BUTTONS
+   ========================================================= */
+
+.information-network-link,
+.caselink-button {
+  display: inline-block;
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  border: 0;
+  background: var(--blue);
+  color: var(--white) !important;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.information-network-link:hover,
+.caselink-button:hover {
+  background: var(--blue-light);
+  text-decoration: underline;
+}
+
+.accordion > a:focus-visible,
+.information-network-link:focus-visible,
+.caselink-button:focus-visible,
+.level-tab:focus-visible {
+  outline: 3px solid var(--maize);
+  outline-offset: 3px;
+}
+
+.caselink-button {
+  border-radius: 2rem;
+  color: var(--maize) !important;
+}
+
+
+/* =========================================================
+   NOTE BOX
+   ========================================================= */
+
+.note-box {
+  margin: 1rem 0;
+  padding: 1rem;
+  border-left: 10px solid var(--blue);
+  background: var(--light-gray);
+}
+
+
+/* =========================================================
+   PROGRESS BAR
+   ========================================================= */
+
+.progress {
+  width: 100%;
+  background: var(--light-gray);
+}
+
+.progress-bar {
+  padding: 0.25rem;
+  background: var(--maize);
+  color: var(--blue);
+  font-weight: 700;
+  text-align: center;
+}
+
+
+/* =========================================================
+   ICONS
+   ========================================================= */
+
+.section-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-right: 0.4rem;
+  vertical-align: middle;
+  object-fit: contain;
+}
+
+
+/* =========================================================
+   LEVEL RECAP TABS
+   ========================================================= */
+
+.level-recap {
+  margin: 1rem 0;
+}
+
+.level-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  background: var(--blue);
+}
+
+.level-tab {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 2px solid transparent;
+  background: transparent;
+  color: var(--white);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.level-tab:hover {
+  background: var(--blue-light);
+}
+
+.level-tab.active,
+.level-tab[aria-selected="true"] {
+  border-color: var(--maize);
+  background: var(--white);
+  color: var(--blue);
+}
+
+.level-tab-number {
+  display: inline-block;
+  margin-right: 0.4rem;
+  font-weight: 700;
+}
+
+.level-panel[hidden] {
+  display: none;
+}
+
+.level-panel .simulation-recap {
+  margin-top: 0;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media only screen and (max-width: 600px) {
+  .coverpage-container {
+    width: 92vw;
+  }
+
+  .level-tabs {
+    display: block;
+  }
+
+  .level-tab {
+    display: block;
+    width: 100%;
+    text-align: left;
+  }
+
+  .avatar-message,
+  .IM_Avatar > div {
+    display: block;
+  }
+
+  .avatar-message img,
+  .IM_Avatar img {
+    margin: 0 0 1rem;
+  }
+}
+
+/* =========================================================
+   FINAL STRATEGIC PROFILE
+   ========================================================= */
+
+.strategy-profile {
+  margin: 1rem 0;
+  padding: 1.5rem;
+  border: 2px solid var(--blue, #00274c);
+  border-radius: 0.5rem;
+  background: #fff;
+}
+
+.profile-label {
+  margin: 0 0 0.5rem;
+  color: var(--purple, #575294);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.strategy-profile h2 {
+  margin: 0 0 1rem;
+  color: var(--blue, #00274c);
+  line-height: 1.3;
+}
+
+.profile-introduction,
+.profile-note {
+  line-height: 1.6;
+}
+
+.profile-status {
+  margin: 1rem 0;
+  font-weight: 700;
+}
+
+.profile-results[hidden] {
+  display: none;
+}
+
+.profile-dimension {
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--border-gray, #d6d6d6);
+}
+
+.profile-dimension-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.profile-dimension h3 {
+  margin: 0;
+  color: var(--blue, #00274c);
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.profile-percentage {
+  color: var(--blue, #00274c);
+  font-size: 1.25rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.profile-description {
+  margin: 0.5rem 0 0.75rem;
+  color: #2f2f2f;
+  line-height: 1.5;
+}
+
+.profile-track {
+  height: 1rem;
+  overflow: hidden;
+  border: 1px solid var(--blue, #00274c);
+  border-radius: 0.25rem;
+  background: var(--light-gray, #f2f2f2);
+}
+
+.profile-fill {
+  height: 100%;
+  background: var(--blue, #00274c);
+}
+
+.profile-scale {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.35rem;
+  color: #555;
+  font-size: 0.8rem;
+}
+
+.profile-points {
+  margin: 0.5rem 0 0;
+  color: #555;
+  font-size: 0.875rem;
+}
+
+.profile-note {
+  margin: 1rem 0 0;
+  padding: 1rem;
+  border-left: 5px solid var(--maize, #ffcb05);
+  background: var(--light-gray, #f2f2f2);
+}
+
+@media only screen and (max-width: 600px) {
+  .strategy-profile {
+    padding: 1rem;
+  }
+
+  .profile-dimension-header {
+    align-items: flex-start;
+  }
+}
+
+
+/* Position the help control at the upper right of the header. */
+.simulation-help-bar {
+  display: flex;
+  justify-content: flex-end;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+}
+
+.simulation-help {
+  position: relative;
+  max-width: 100%;
+}
+
+/* Native details summary functions as the expandable button. */
+.simulation-help > summary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  list-style: none;
+  cursor: pointer;
+
+  padding: 9px 14px;
+  border: 1px solid #00274c;
+  border-radius: 6px;
+
+  background: #ffffff;
+  color: #00274c;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.simulation-help > summary::-webkit-details-marker {
+  display: none;
+}
+
+.simulation-help > summary:hover {
+  background: #eef3f8;
+}
+
+.simulation-help > summary:focus-visible {
+  outline: 3px solid #005a9c;
+  outline-offset: 3px;
+}
+
+.simulation-help[open] > summary {
+  background: #00274c;
+  color: #ffffff;
+}
+
+/* Expands in the page rather than covering survey controls. */
+.simulation-help-panel {
+  width: 380px;
+  max-width: 100%;
+  box-sizing: border-box;
+
+  margin-top: 8px;
+  padding: 16px;
+  border: 1px solid #00274c;
+  border-radius: 6px;
+
+  background: #f7f9fb;
+  color: #222222;
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.simulation-help-panel h2 {
+  margin: 0 0 10px;
+  color: #00274c;
+  font-size: 18px;
+}
+
+.simulation-help-panel p {
+  margin: 0 0 12px;
+}
+
+.simulation-help-panel p:last-child {
+  margin-bottom: 0;
+}
+
+.simulation-help-panel a {
+  color: #005a9c;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  .simulation-help-bar {
+    padding: 8px 0;
+  }
+
+  .simulation-help-panel {
+    width: 100%;
+  }
+}
